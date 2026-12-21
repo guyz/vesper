@@ -1,0 +1,50 @@
+[
+  [
+    10.08,
+    13.24,
+    "My brother Rowan took my place inside the bell.",
+    "bind"
+  ],
+  [
+    13.4,
+    16.17,
+    "We have nine years to bring him home.",
+    "bind"
+  ],
+  [
+    16.85,
+    18.66,
+    "Nobody in town remembers him,",
+    "bind"
+  ],
+  [
+    18.66,
+    22.06,
+    "so I tell the children about him while we cast bells.",
+    "bind"
+  ],
+  [
+    23.46,
+    25.94,
+    "A little girl asked me last night,",
+    "lampQuestion"
+  ],
+  [
+    26.03,
+    28.78,
+    "“Do you think Rowan can see our lamp?”",
+    "lampQuestion"
+  ],
+  [
+    30.06,
+    31.79,
+    "I can see it, Nessa.",
+    "lampReply"
+  ],
+  [
+    36.22,
+    38.12,
+    "I can see them all.",
+    "lampReply"
+  ]
+]

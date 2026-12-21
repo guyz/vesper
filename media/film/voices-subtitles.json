@@ -1,0 +1,98 @@
+[
+  [
+    0.496,
+    2.136,
+    "I know your voice, Nessa.",
+    "orraOrder"
+  ],
+  [
+    2.136,
+    4.491,
+    "For nine years you told my men that",
+    "orraOrder"
+  ],
+  [
+    4.491,
+    7.046,
+    "the people of Vesper were safely home.",
+    "orraOrder"
+  ],
+  [
+    7.046,
+    9.404,
+    "Where did you think your song went?",
+    "orraOrder"
+  ],
+  [
+    10.892,
+    13.047,
+    "I thought I was turning them away.",
+    "orraAnswer"
+  ],
+  [
+    13.047,
+    15.439,
+    "What have you done with all those voices?",
+    "orraAnswer"
+  ],
+  [
+    16.486,
+    18.985,
+    "I’ve spent three centuries gathering enough",
+    "orraGoal"
+  ],
+  [
+    18.985,
+    21.086,
+    "of them to wake the one who made us.",
+    "orraGoal"
+  ],
+  [
+    21.086,
+    22.856,
+    "When Avara opens her eyes,",
+    "orraGoal"
+  ],
+  [
+    22.856,
+    25.958,
+    "I’ll ask her to dream this city back into the sunlight.",
+    "orraGoal"
+  ],
+  [
+    27.861,
+    28.886,
+    "Avara?",
+    "orraAvara"
+  ],
+  [
+    28.886,
+    32.276,
+    "Dad told us that story when the storms kept us up at night.",
+    "orraAvara"
+  ],
+  [
+    32.276,
+    34.184,
+    "He said the islands were the bones of a",
+    "orraAvara"
+  ],
+  [
+    34.184,
+    36.571,
+    "creature that died before we were born.",
+    "orraAvara"
+  ],
+  [
+    39.057,
+    41.459,
+    "Come down through the palace foundations.",
+    "orraDescent"
+  ],
+  [
+    41.459,
+    44.923,
+    "You can judge for yourself how much of that story is true.",
+    "orraDescent"
+  ]
+]

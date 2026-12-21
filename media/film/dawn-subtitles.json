@@ -1,0 +1,44 @@
+[
+  [
+    1.864,
+    3.23,
+    "We rang the morning bell.",
+    "endingReturn"
+  ],
+  [
+    3.23,
+    5.35,
+    "The soldiers put down their swords.",
+    "endingReturn"
+  ],
+  [
+    5.35,
+    7.57,
+    "For the first time in three hundred years,",
+    "endingReturn"
+  ],
+  [
+    7.57,
+    9.956,
+    "every one of them could decide where to go.",
+    "endingReturn"
+  ],
+  [
+    14.918,
+    19.17,
+    "We sat on the palace steps and shared an apple before he left.",
+    "endingApple"
+  ],
+  [
+    19.17,
+    22.32,
+    "He took out that old knife to peel it for me.",
+    "endingApple"
+  ],
+  [
+    22.32,
+    25.883,
+    "I’m older than he is now. I let him do it anyway.",
+    "endingApple"
+  ]
+]

@@ -1,0 +1,50 @@
+[
+  [
+    1.26,
+    3.487,
+    "We’ve reached Orra as it is today.",
+    "orraNow"
+  ],
+  [
+    3.487,
+    5.01,
+    "Lend me your light.",
+    "orraNow"
+  ],
+  [
+    5.01,
+    8.399,
+    "That staircase was above the water when I last saw it.",
+    "orraNow"
+  ],
+  [
+    9.686,
+    13.07,
+    "I can see fish swimming through a window over my head.",
+    "orraAir"
+  ],
+  [
+    13.07,
+    14.329,
+    "How am I breathing?",
+    "orraAir"
+  ],
+  [
+    16.217,
+    18.68,
+    "I can still hear you breathing, Rowan.",
+    "orraBreath"
+  ],
+  [
+    18.68,
+    21.36,
+    "Only your voice has travelled through the bronze.",
+    "orraBreath"
+  ],
+  [
+    21.36,
+    24.921,
+    "That’s how the emperor’s been speaking to us all these years.",
+    "orraBreath"
+  ]
+]

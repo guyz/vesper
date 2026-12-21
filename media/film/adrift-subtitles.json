@@ -1,0 +1,50 @@
+[
+  [
+    1.041,
+    2.888,
+    "You’re aboard my flagship,",
+    "shipLight"
+  ],
+  [
+    2.888,
+    5.738,
+    "the morning we took the people out of Orra.",
+    "shipLight"
+  ],
+  [
+    5.738,
+    8.968,
+    "Those fires along the sea wall are our signals.",
+    "shipLight"
+  ],
+  [
+    8.968,
+    11.115,
+    "There’s still one boat missing.",
+    "shipLight"
+  ],
+  [
+    12.724,
+    15.515,
+    "The ship at the end of the line has lost her mast.",
+    "shipRush"
+  ],
+  [
+    15.515,
+    19.256,
+    "If we don’t get a rope across, she’ll drift back into the harbour.",
+    "shipRush"
+  ],
+  [
+    21.374,
+    24.675,
+    "Run a line from the forward winch to the rescue boat.",
+    "shipCall"
+  ],
+  [
+    24.675,
+    26.275,
+    "I’ll turn us into the wind.",
+    "shipCall"
+  ]
+]

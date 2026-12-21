@@ -1,0 +1,44 @@
+[
+  [
+    1.101,
+    4.081,
+    "Every ship was under the command of Admiral Iona.",
+    "saltCaptain"
+  ],
+  [
+    4.081,
+    7.849,
+    "Dad used to say she drowned the people of Orra in their beds.",
+    "saltCaptain"
+  ],
+  [
+    9.021,
+    12.137,
+    "Then why did she take the trouble to sail them here?",
+    "saltMark"
+  ],
+  [
+    12.137,
+    14.945,
+    "There’s a message scratched into the back of the plate.",
+    "saltMark"
+  ],
+  [
+    16.527,
+    20.239,
+    "If the soldiers stop you, give them the names of your dead.",
+    "saltMessage"
+  ],
+  [
+    20.239,
+    22.929,
+    "Keep your children away from the bells.",
+    "saltMessage"
+  ],
+  [
+    22.929,
+    25.898,
+    "I’ll leave a light burning for you at the headland.",
+    "saltMessage"
+  ]
+]

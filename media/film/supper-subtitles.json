@@ -1,0 +1,104 @@
+[
+  [
+    0.858,
+    3.19,
+    "There are two bowls on that table.",
+    "winterTable"
+  ],
+  [
+    3.19,
+    6.48,
+    "Senn still puts one out for his son on Sundays.",
+    "winterTable"
+  ],
+  [
+    6.48,
+    8.81,
+    "Did your family lose someone too?",
+    "winterTable"
+  ],
+  [
+    10.161,
+    12.78,
+    "My father died at sea when I was a baby.",
+    "winterFather"
+  ],
+  [
+    12.78,
+    15.44,
+    "We put a bowl out every night that winter.",
+    "winterFather"
+  ],
+  [
+    15.44,
+    17.174,
+    "We knew it was the ninth year,",
+    "winterFather"
+  ],
+  [
+    17.174,
+    20.127,
+    "but we couldn’t see the moon to count the days.",
+    "winterFather"
+  ],
+  [
+    20.994,
+    23.28,
+    "Were you expecting him to come home?",
+    "winterCustom"
+  ],
+  [
+    24.283,
+    26.631,
+    "In those days, once every nine years,",
+    "winterReturn"
+  ],
+  [
+    26.631,
+    29.8,
+    "the dead could spend a night with their families.",
+    "winterReturn"
+  ],
+  [
+    29.8,
+    33.865,
+    "We’d ring a bell at sunset and again at dawn to send them back.",
+    "winterReturn"
+  ],
+  [
+    34.687,
+    38.09,
+    "I was sitting by the fire when I heard him knocking.",
+    "winterFind"
+  ],
+  [
+    38.09,
+    41.23,
+    "He was so tall he had to duck under the lintel.",
+    "winterFind"
+  ],
+  [
+    41.23,
+    44.236,
+    "He sat down beside me and peeled me an apple.",
+    "winterFind"
+  ],
+  [
+    54.657,
+    57.04,
+    "Later he saw the empty grain bin.",
+    "winterHunger"
+  ],
+  [
+    57.04,
+    59.885,
+    "When the emperor asked for volunteers to stay",
+    "winterHunger"
+  ],
+  [
+    59.885,
+    63.392,
+    "and bring in the harvest, my father put his hand up.",
+    "winterHunger"
+  ]
+]

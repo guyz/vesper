@@ -1,0 +1,38 @@
+[
+  [
+    1.036,
+    3.67,
+    "If we can free even one of those guards,",
+    "reasonBind"
+  ],
+  [
+    3.67,
+    6.766,
+    "we might find a way to get you out of the bell too, Rowan.",
+    "reasonBind"
+  ],
+  [
+    8.324,
+    11.635,
+    "We can’t go back and save the guards from drowning.",
+    "memoryRule"
+  ],
+  [
+    11.635,
+    14.995,
+    "But their voices are still here, just as mine was.",
+    "memoryRule"
+  ],
+  [
+    14.995,
+    16.587,
+    "They can hear us, Rowan.",
+    "memoryRule"
+  ],
+  [
+    16.587,
+    19.514,
+    "So can anyone else listening through a bell.",
+    "memoryRule"
+  ]
+]

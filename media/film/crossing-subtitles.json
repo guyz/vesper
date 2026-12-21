@@ -1,0 +1,122 @@
+[
+  [
+    1.131,
+    2.92,
+    "See that ferry under the bridge?",
+    "boatStart"
+  ],
+  [
+    2.92,
+    5.102,
+    "Kit hid the last few families on board",
+    "boatStart"
+  ],
+  [
+    5.102,
+    7.45,
+    "while they waited for the patrol to pass.",
+    "boatStart"
+  ],
+  [
+    9.126,
+    12.73,
+    "The soldiers wanted me to account for everyone who left the docks.",
+    "boatKit"
+  ],
+  [
+    12.73,
+    15.292,
+    "Kit kept a copy of my report under the tiller.",
+    "boatKit"
+  ],
+  [
+    17.767,
+    20.46,
+    "You wrote that every passenger drowned.",
+    "boatNames"
+  ],
+  [
+    20.46,
+    23.41,
+    "Captain, that’s Orin’s name. There’s Lys, too.",
+    "boatNames"
+  ],
+  [
+    23.41,
+    25.58,
+    "I saw them both alive in Vesper.",
+    "boatNames"
+  ],
+  [
+    30.385,
+    31.41,
+    "I lied.",
+    "boatLie"
+  ],
+  [
+    31.41,
+    33.84,
+    "The soldiers had orders to find the missing.",
+    "boatLie"
+  ],
+  [
+    33.84,
+    36.0,
+    "When a mother told them her boy had drowned,",
+    "boatLie"
+  ],
+  [
+    36.0,
+    38.673,
+    "they crossed him off their list and stopped looking.",
+    "boatLie"
+  ],
+  [
+    39.919,
+    42.12,
+    "So I reported the whole ferry lost.",
+    "boatWhy"
+  ],
+  [
+    42.12,
+    43.95,
+    "The patrol turned away.",
+    "boatWhy"
+  ],
+  [
+    43.95,
+    47.722,
+    "But those families were still hiding right under the watch bell.",
+    "boatWhy"
+  ],
+  [
+    49.465,
+    52.76,
+    "Kit was down in the street waiting for you to ring that bell.",
+    "boatDrown"
+  ],
+  [
+    52.76,
+    54.59,
+    "Is that why you never warned him?",
+    "boatDrown"
+  ],
+  [
+    59.167,
+    60.67,
+    "Two rings meant run.",
+    "boatTruth"
+  ],
+  [
+    60.67,
+    64.23,
+    "If I rang that bell, the patrol would find those families.",
+    "boatTruth"
+  ],
+  [
+    64.23,
+    66.979,
+    "So I opened the gate without warning my son.",
+    "boatTruth"
+  ]
+]

@@ -1,0 +1,110 @@
+[
+  [
+    1.676,
+    4.59,
+    "The dead are carrying stretchers, Aldren.",
+    "saintReason"
+  ],
+  [
+    4.59,
+    6.12,
+    "Who are they looking for?",
+    "saintReason"
+  ],
+  [
+    6.12,
+    8.699,
+    "Why does hearing Nessa sing stop them?",
+    "saintReason"
+  ],
+  [
+    10.042,
+    13.95,
+    "They’re under orders to bring every family in Vesper home.",
+    "saintArmy"
+  ],
+  [
+    13.95,
+    15.322,
+    "I followed them once.",
+    "saintArmy"
+  ],
+  [
+    15.322,
+    17.434,
+    "They carried a man into the sea",
+    "saintArmy"
+  ],
+  [
+    17.434,
+    20.272,
+    "and kept walking until I couldn’t see him.",
+    "saintArmy"
+  ],
+  [
+    21.763,
+    24.231,
+    "Every nine years the army calls the roll.",
+    "saintAnswer"
+  ],
+  [
+    24.231,
+    25.977,
+    "Nessa sings through the bell",
+    "saintAnswer"
+  ],
+  [
+    25.977,
+    28.565,
+    "and tells them everyone in Vesper is home.",
+    "saintAnswer"
+  ],
+  [
+    28.565,
+    29.95,
+    "They believe her once.",
+    "saintAnswer"
+  ],
+  [
+    29.95,
+    32.358,
+    "They won’t accept the same voice twice.",
+    "saintAnswer"
+  ],
+  [
+    33.796,
+    36.51,
+    "You could let the singer out after nine years.",
+    "saintCause"
+  ],
+  [
+    36.51,
+    37.557,
+    "Why kill them?",
+    "saintCause"
+  ],
+  [
+    38.808,
+    42.705,
+    "When I opened the bell, the first singer called out to his mother.",
+    "saintFear"
+  ],
+  [
+    42.705,
+    44.417,
+    "The soldiers knew his voice.",
+    "saintFear"
+  ],
+  [
+    44.417,
+    47.783,
+    "They followed her home and took six families that night.",
+    "saintFear"
+  ],
+  [
+    47.783,
+    49.672,
+    "I never let another singer out.",
+    "saintFear"
+  ]
+]

@@ -1,0 +1,56 @@
+[
+  [
+    0.825,
+    1.85,
+    "Wait, Nessa.",
+    "registerDate"
+  ],
+  [
+    1.85,
+    4.91,
+    "The date of the draw’s right here beside your name.",
+    "registerDate"
+  ],
+  [
+    4.91,
+    8.605,
+    "Hadrik signed the order for my burial three days earlier.",
+    "registerDate"
+  ],
+  [
+    9.636,
+    12.43,
+    "You mean they knew who was going into the bell?",
+    "registerDoubt"
+  ],
+  [
+    12.43,
+    15.109,
+    "They made us stand in the square all morning",
+    "registerDoubt"
+  ],
+  [
+    15.109,
+    17.37,
+    "to watch him draw a name from a bowl.",
+    "registerDoubt"
+  ],
+  [
+    19.557,
+    20.993,
+    "Ruth was your nurse.",
+    "registerLead"
+  ],
+  [
+    20.993,
+    23.72,
+    "She kept copies of the burial orders.",
+    "registerLead"
+  ],
+  [
+    23.72,
+    25.802,
+    "Ask her why they picked you.",
+    "registerLead"
+  ]
+]

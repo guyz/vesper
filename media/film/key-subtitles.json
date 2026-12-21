@@ -1,0 +1,50 @@
+[
+  [
+    1.088,
+    3.581,
+    "Take the bronze key from the chart table.",
+    "shipKey"
+  ],
+  [
+    3.581,
+    6.541,
+    "It came from the same casting as the palace doors.",
+    "shipKey"
+  ],
+  [
+    6.541,
+    9.855,
+    "Hold on to it and I’ll take you to Orra as it is today.",
+    "shipKey"
+  ],
+  [
+    11.41,
+    13.955,
+    "These memories could show us what he did.",
+    "shipKeyWhy"
+  ],
+  [
+    13.955,
+    16.184,
+    "Can we actually stop him from here?",
+    "shipKeyWhy"
+  ],
+  [
+    17.426,
+    20.948,
+    "You freed nine guards by speaking to them through a bell.",
+    "shipPower"
+  ],
+  [
+    20.948,
+    24.138,
+    "The emperor uses that same power to command an army.",
+    "shipPower"
+  ],
+  [
+    24.138,
+    26.632,
+    "We’re going to take the bell away from him.",
+    "shipPower"
+  ]
+]

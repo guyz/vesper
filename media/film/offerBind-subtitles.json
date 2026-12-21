@@ -1,0 +1,38 @@
+[
+  [
+    0.531,
+    2.721,
+    "You’re still inside that bell, Rowan.",
+    "kingBind"
+  ],
+  [
+    2.721,
+    6.384,
+    "What will you do with tomorrow if you can’t even open a door?",
+    "kingBind"
+  ],
+  [
+    8.589,
+    11.23,
+    "You don’t get to decide that for us, Corven.",
+    "kingReply"
+  ],
+  [
+    11.23,
+    13.747,
+    "Give me the bell and let those people go.",
+    "kingReply"
+  ],
+  [
+    14.539,
+    16.222,
+    "Bring the singers to the throne.",
+    "kingCall"
+  ],
+  [
+    16.222,
+    18.115,
+    "We’re close enough to wake her now.",
+    "kingCall"
+  ]
+]

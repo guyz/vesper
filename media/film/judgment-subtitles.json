@@ -1,0 +1,92 @@
+[
+  [
+    0.521,
+    3.091,
+    "I can hear the water at the door again.",
+    "kingFear"
+  ],
+  [
+    3.091,
+    6.021,
+    "Iona, please. Is there room on your boat?",
+    "kingFear"
+  ],
+  [
+    7.239,
+    10.612,
+    "You can come aboard. Leave the crown on the steps.",
+    "kingRest"
+  ],
+  [
+    14.597,
+    17.205,
+    "That’s the last spike out. She’s safe.",
+    "lastCut"
+  ],
+  [
+    17.205,
+    20.655,
+    "If I cut the copper now, every soldier will be free.",
+    "lastCut"
+  ],
+  [
+    20.655,
+    23.793,
+    "Nobody will ever be able to call up an army again.",
+    "lastCut"
+  ],
+  [
+    25.446,
+    27.596,
+    "It’ll also close the way home.",
+    "lastCost"
+  ],
+  [
+    27.596,
+    30.016,
+    "No more visits on the ninth year.",
+    "lastCost"
+  ],
+  [
+    30.016,
+    34.506,
+    "I’ve waited a very long time to sit down with my father again.",
+    "lastCost"
+  ],
+  [
+    35.896,
+    38.347,
+    "We could ring the morning bell instead.",
+    "lastRing"
+  ],
+  [
+    38.347,
+    41.347,
+    "That would free them and keep the way home open.",
+    "lastRing"
+  ],
+  [
+    41.347,
+    45.231,
+    "But what if someone else uses the bell to bind them all over again?",
+    "lastRing"
+  ],
+  [
+    46.861,
+    48.849,
+    "Give me the first nine years.",
+    "lastStand"
+  ],
+  [
+    48.849,
+    51.649,
+    "I know the ports that would take a turn after me.",
+    "lastStand"
+  ],
+  [
+    51.649,
+    53.708,
+    "It has to be their choice, Rowan.",
+    "lastStand"
+  ]
+]

@@ -1,0 +1,86 @@
+[
+  [
+    1.615,
+    3.55,
+    "There’s no grain in here.",
+    "portEmpty"
+  ],
+  [
+    3.55,
+    5.574,
+    "There are bunks all the way up to the roof,",
+    "portEmpty"
+  ],
+  [
+    5.574,
+    7.812,
+    "and there are children asleep in them.",
+    "portEmpty"
+  ],
+  [
+    10.238,
+    12.683,
+    "Hundreds of families were trying to leave",
+    "portBodies"
+  ],
+  [
+    12.683,
+    14.78,
+    "before the emperor took their port.",
+    "portBodies"
+  ],
+  [
+    14.78,
+    17.1,
+    "He ordered us to turn the ships back.",
+    "portBodies"
+  ],
+  [
+    17.1,
+    20.077,
+    "His soldiers needed people to run the warehouses.",
+    "portBodies"
+  ],
+  [
+    21.31,
+    24.41,
+    "The officer waiting on the quay was my father.",
+    "portFather"
+  ],
+  [
+    24.41,
+    26.37,
+    "I begged him to come aboard.",
+    "portFather"
+  ],
+  [
+    26.37,
+    28.796,
+    "He said he had orders to search us.",
+    "portFather"
+  ],
+  [
+    29.965,
+    31.287,
+    "What did you do?",
+    "portSignal"
+  ],
+  [
+    32.02,
+    35.86,
+    "I raised the signal for the fleet to turn its guns on the quay.",
+    "portFight"
+  ],
+  [
+    40.22,
+    43.25,
+    "Father saw the flags go up and smiled at me.",
+    "portFight"
+  ],
+  [
+    43.89,
+    47.42,
+    "I think it was the first time he’d recognised me in twenty years.",
+    "portFight"
+  ]
+]

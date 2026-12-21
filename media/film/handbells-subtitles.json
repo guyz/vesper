@@ -1,0 +1,68 @@
+[
+  [
+    0.575,
+    4.35,
+    "Orin, I need you to hear this in case Aldren takes me tonight.",
+    "tallaIntro"
+  ],
+  [
+    4.35,
+    5.85,
+    "The little bells worked.",
+    "tallaIntro"
+  ],
+  [
+    5.85,
+    8.062,
+    "A hundred people each sang into one",
+    "tallaIntro"
+  ],
+  [
+    8.062,
+    10.375,
+    "and the dead walked straight past us.",
+    "tallaIntro"
+  ],
+  [
+    10.995,
+    13.25,
+    "But every singer fell asleep for a day.",
+    "tallaTest"
+  ],
+  [
+    13.25,
+    15.76,
+    "We’d asked half the fire brigade to sing.",
+    "tallaTest"
+  ],
+  [
+    15.76,
+    19.454,
+    "When the roof caught, there was hardly anyone awake to fight it.",
+    "tallaTest"
+  ],
+  [
+    21.121,
+    23.14,
+    "I’ve drawn up a way to take turns.",
+    "tallaPlan"
+  ],
+  [
+    23.14,
+    25.034,
+    "With a thousand of us, only two",
+    "tallaPlan"
+  ],
+  [
+    25.034,
+    27.35,
+    "or three would sleep on any given day.",
+    "tallaPlan"
+  ],
+  [
+    27.35,
+    29.242,
+    "The plans are in the wage book.",
+    "tallaPlan"
+  ]
+]

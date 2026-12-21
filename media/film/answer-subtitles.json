@@ -1,0 +1,80 @@
+[
+  [
+    1.17,
+    2.03,
+    "Elsie.",
+    "wardName"
+  ],
+  [
+    2.03,
+    3.72,
+    "I’m glad I know her name.",
+    "wardName"
+  ],
+  [
+    4.19,
+    6.67,
+    "All I could hear through the bronze",
+    "wardName"
+  ],
+  [
+    6.67,
+    9.33,
+    "was a little girl asking if she could sing it again.",
+    "wardName"
+  ],
+  [
+    10.924,
+    15.11,
+    "I spent nine years learning which notes made the bronze shake.",
+    "wardCrack"
+  ],
+  [
+    15.11,
+    19.165,
+    "When I heard her, I sang the highest one until the bell split.",
+    "wardCrack"
+  ],
+  [
+    20.847,
+    22.8,
+    "You could have brought the tower down.",
+    "wardRisk"
+  ],
+  [
+    22.8,
+    25.519,
+    "Was that the only way you could get a message to me?",
+    "wardRisk"
+  ],
+  [
+    26.77,
+    28.29,
+    "I thought so.",
+    "wardCities"
+  ],
+  [
+    28.32,
+    29.7,
+    "Then the crack opened",
+    "wardCities"
+  ],
+  [
+    29.7,
+    33.08,
+    "and I heard bells answering me from thousands of towns.",
+    "wardCities"
+  ],
+  [
+    33.26,
+    34.89,
+    "Some were crying for help.",
+    "wardCities"
+  ],
+  [
+    34.95,
+    36.59,
+    "One was giving orders.",
+    "wardCities"
+  ]
+]

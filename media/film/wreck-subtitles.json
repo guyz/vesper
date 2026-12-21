@@ -1,0 +1,158 @@
+[
+  [
+    0.814,
+    3.77,
+    "He’d wound that chain around the ship’s bell.",
+    "headBell"
+  ],
+  [
+    3.77,
+    6.36,
+    "There’s a name scratched inside the rim.",
+    "headBell"
+  ],
+  [
+    6.36,
+    10.06,
+    "“Iona.” The letters are so small I nearly missed them.",
+    "headBell"
+  ],
+  [
+    11.413,
+    15.51,
+    "I scratched those letters into our supper bell when I was twelve.",
+    "headHello"
+  ],
+  [
+    15.51,
+    17.93,
+    "When I went to sea I took it with me.",
+    "headHello"
+  ],
+  [
+    17.93,
+    21.035,
+    "You’ve just saved the last thing I have of home.",
+    "headHello"
+  ],
+  [
+    22.76,
+    25.24,
+    "In Vesper, our captain saved a whole boatload",
+    "headQuestion"
+  ],
+  [
+    25.24,
+    26.93,
+    "by declaring them dead.",
+    "headQuestion"
+  ],
+  [
+    27.14,
+    29.43,
+    "You crossed the refugees off your list.",
+    "headQuestion"
+  ],
+  [
+    29.51,
+    31.71,
+    "Why are the soldiers still after us?",
+    "headQuestion"
+  ],
+  [
+    33.188,
+    35.98,
+    "Your captain swore his passengers had died.",
+    "headReply"
+  ],
+  [
+    35.98,
+    38.29,
+    "I only struck the names from my books.",
+    "headReply"
+  ],
+  [
+    38.29,
+    40.14,
+    "The emperor had a copy.",
+    "headReply"
+  ],
+  [
+    40.14,
+    41.707,
+    "He listed every missing family",
+    "headReply"
+  ],
+  [
+    41.707,
+    44.63,
+    "and sent his army to find their children, too.",
+    "headReply"
+  ],
+  [
+    45.773,
+    47.65,
+    "My brother and I have heard him.",
+    "headRisk"
+  ],
+  [
+    47.65,
+    49.866,
+    "The soldiers are coming for our town,",
+    "headRisk"
+  ],
+  [
+    49.866,
+    52.79,
+    "and he’s giving orders from a city under the water.",
+    "headRisk"
+  ],
+  [
+    52.79,
+    54.369,
+    "How do we make him stop?",
+    "headRisk"
+  ],
+  [
+    55.64,
+    57.88,
+    "You need the key to the palace.",
+    "headRoute"
+  ],
+  [
+    57.88,
+    59.94,
+    "It went down with my ship.",
+    "headRoute"
+  ],
+  [
+    59.94,
+    62.66,
+    "I can take you back to the morning we sailed,",
+    "headRoute"
+  ],
+  [
+    62.66,
+    65.526,
+    "but this bell makes me start at the beginning.",
+    "headRoute"
+  ],
+  [
+    66.81,
+    68.22,
+    "Take my bell.",
+    "headTime"
+  ],
+  [
+    68.33,
+    71.45,
+    "Listen for my father knocking at the door.",
+    "headTime"
+  ],
+  [
+    73.4,
+    77.39,
+    "That’s where it starts, the winter we couldn’t see the sun.",
+    "headTime"
+  ]
+]

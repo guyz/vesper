@@ -1,0 +1,80 @@
+[
+  [
+    1.043,
+    5.11,
+    "Soldiers of Orra, find every citizen still listed as missing.",
+    "chapelCry"
+  ],
+  [
+    5.11,
+    7.96,
+    "Bring them home along the old salt road.",
+    "chapelCry"
+  ],
+  [
+    7.96,
+    9.708,
+    "Carry those who can’t walk.",
+    "chapelCry"
+  ],
+  [
+    11.15,
+    13.37,
+    "They’re carrying people away on stretchers",
+    "chapelMatch"
+  ],
+  [
+    13.37,
+    15.52,
+    "because they think they’re taking them home.",
+    "chapelMatch"
+  ],
+  [
+    15.52,
+    17.915,
+    "Nessa, have you heard that voice before?",
+    "chapelMatch"
+  ],
+  [
+    19.184,
+    21.69,
+    "I heard him when I cracked the great bell.",
+    "chapelVoice"
+  ],
+  [
+    21.69,
+    23.604,
+    "He’s calling them back to Orra.",
+    "chapelVoice"
+  ],
+  [
+    23.604,
+    26.11,
+    "That was the capital of the old empire.",
+    "chapelVoice"
+  ],
+  [
+    26.11,
+    28.561,
+    "It sank more than three hundred years ago.",
+    "chapelVoice"
+  ],
+  [
+    31.143,
+    34.02,
+    "If the army’s marching to a city under the sea,",
+    "fenRoad"
+  ],
+  [
+    34.02,
+    36.41,
+    "nobody they take will come back alive.",
+    "fenRoad"
+  ],
+  [
+    36.41,
+    40.2,
+    "Let’s follow the salt road and see where they got their list.",
+    "fenRoad"
+  ]
+]

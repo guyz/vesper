@@ -1,0 +1,44 @@
+[
+  [
+    1.073,
+    3.0,
+    "I want to go home, Rowan.",
+    "reasonShatter"
+  ],
+  [
+    3.0,
+    6.23,
+    "If we find out who’s giving the dead their orders,",
+    "reasonShatter"
+  ],
+  [
+    6.23,
+    8.419,
+    "maybe we can get our town back.",
+    "reasonShatter"
+  ],
+  [
+    10.199,
+    13.51,
+    "We can’t go back and save the guards from drowning.",
+    "memoryRule"
+  ],
+  [
+    13.51,
+    16.87,
+    "But their voices are still here, just as mine was.",
+    "memoryRule"
+  ],
+  [
+    16.87,
+    18.462,
+    "They can hear us, Rowan.",
+    "memoryRule"
+  ],
+  [
+    18.462,
+    21.389,
+    "So can anyone else listening through a bell.",
+    "memoryRule"
+  ]
+]

@@ -1,0 +1,62 @@
+[
+  [
+    1.164,
+    4.501,
+    "Twenty years have passed since the winter you saw.",
+    "portAge"
+  ],
+  [
+    4.501,
+    5.631,
+    "The sun is back.",
+    "portAge"
+  ],
+  [
+    5.631,
+    8.371,
+    "We’ve had twelve good harvests in a row.",
+    "portAge"
+  ],
+  [
+    8.371,
+    12.106,
+    "Corven’s still fighting for control of the grain ports.",
+    "portAge"
+  ],
+  [
+    13.433,
+    15.097,
+    "The sails out there are red,",
+    "portSky"
+  ],
+  [
+    15.097,
+    18.207,
+    "just like the ones on the wreck below the lighthouse.",
+    "portSky"
+  ],
+  [
+    18.207,
+    20.822,
+    "How did you get command of an imperial ship?",
+    "portSky"
+  ],
+  [
+    22.295,
+    25.087,
+    "I joined Corven’s navy when I was sixteen.",
+    "portFlag"
+  ],
+  [
+    25.087,
+    27.222,
+    "I thought if I got close enough to him,",
+    "portFlag"
+  ],
+  [
+    27.222,
+    29.144,
+    "I could ask for my father back.",
+    "portFlag"
+  ]
+]

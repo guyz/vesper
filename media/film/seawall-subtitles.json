@@ -1,0 +1,50 @@
+[
+  [
+    1.21,
+    3.22,
+    "Look back at the wall, Rowan.",
+    "lastShip"
+  ],
+  [
+    3.28,
+    6.25,
+    "The powder’s burning. We’re far enough away now.",
+    "lastShip"
+  ],
+  [
+    7.41,
+    10.1,
+    "There were people waiting on the sea wall when it broke.",
+    "shipWake"
+  ],
+  [
+    10.12,
+    13.23,
+    "I can see them waving. Did you know they were there?",
+    "shipWake"
+  ],
+  [
+    16.86,
+    18.49,
+    "Those were my gunners.",
+    "shipLoss"
+  ],
+  [
+    18.57,
+    20.58,
+    "They stayed to light the powder.",
+    "shipLoss"
+  ],
+  [
+    20.75,
+    24.01,
+    "You can tell their children how many people we saved,",
+    "shipLoss"
+  ],
+  [
+    24.03,
+    27.05,
+    "but they’ll still ask why I sailed away without them.",
+    "shipLoss"
+  ]
+]

@@ -1,0 +1,44 @@
+[
+  [
+    0.531,
+    2.391,
+    "You’ve seen your own town fall.",
+    "kingShatter"
+  ],
+  [
+    2.391,
+    5.111,
+    "If I gave you the chance to see those streets again,",
+    "kingShatter"
+  ],
+  [
+    5.111,
+    7.155,
+    "would you really turn me down?",
+    "kingShatter"
+  ],
+  [
+    9.131,
+    11.772,
+    "You don’t get to decide that for us, Corven.",
+    "kingReply"
+  ],
+  [
+    11.772,
+    14.289,
+    "Give me the bell and let those people go.",
+    "kingReply"
+  ],
+  [
+    15.081,
+    16.764,
+    "Bring the singers to the throne.",
+    "kingCall"
+  ],
+  [
+    16.764,
+    18.657,
+    "We’re close enough to wake her now.",
+    "kingCall"
+  ]
+]

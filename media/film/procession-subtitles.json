@@ -1,0 +1,56 @@
+[
+  [
+    1.204,
+    3.62,
+    "I know the man carrying that stretcher.",
+    "bearers"
+  ],
+  [
+    3.62,
+    5.545,
+    "I helped bury him last winter.",
+    "bearers"
+  ],
+  [
+    6.197,
+    8.42,
+    "Rowan, stay away from them.",
+    "bearerReply"
+  ],
+  [
+    8.42,
+    10.159,
+    "Last time the dead came through here",
+    "bearerReply"
+  ],
+  [
+    10.159,
+    12.14,
+    "they took a woman from her bed.",
+    "bearerReply"
+  ],
+  [
+    12.14,
+    14.987,
+    "Her husband found her halfway down the river.",
+    "bearerReply"
+  ],
+  [
+    15.682,
+    16.91,
+    "Then why the blankets?",
+    "bearerWhy"
+  ],
+  [
+    16.91,
+    19.77,
+    "They’ve tucked one in at the foot of every stretcher.",
+    "bearerWhy"
+  ],
+  [
+    19.77,
+    22.56,
+    "That’s how we carried the sick up to the infirmary.",
+    "bearerWhy"
+  ]
+]
