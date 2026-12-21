@@ -1614,12 +1614,14 @@ dialog.film:has(.film-bridge) .film-field>:not(.leave){visibility:hidden}
 }
 
 /* The west gallery. Both side wings leave the window and the inlaid floor visible. */
-#sheet .veil.characters{--menu:clamp(12px,min(1.39vw,2.31vh),30px);background:#080808}
-#sheet .characters .folio{
-  width:100vw;height:100vh;max-height:none;outline:0;border:0;box-shadow:none;
+#sheet .veil.characters{
+  --menu:clamp(12px,min(1.39vw,2.31vh),30px);
   background:linear-gradient(#040308cf,transparent 23%,transparent 69%,#080609eb),
-    linear-gradient(90deg,#070507e6 0%,#070608aa 20%,transparent 40% 60%,#070608aa 80%,#070507e6),
-    var(--armoryHall) center 73% / cover no-repeat;
+    linear-gradient(90deg,#070507ba 0%,#070608aa 20%,transparent 40% 60%,#070608aa 80%,#070507ba),
+    #080808 var(--armoryHall) center 73% / cover no-repeat;
+}
+#sheet .characters .folio{
+  width:100vw;height:100vh;max-height:none;outline:0;border:0;box-shadow:none;background:none;
 }
 #sheet .characters .folio::before,#sheet .characters .folio::after,#sheet .characters .turntable::before,#sheet .characters .turntable::after{display:none}
 #sheet .characters .content{margin:0;flex:1;display:grid}
@@ -2078,7 +2080,7 @@ dialog.film:has(.film-bridge) .film-field>:not(.leave){visibility:hidden}
 :root.gentle #hit,:root.gentle #shade::after{display:none}
 :root.gentle #sheet .foe-face,:root.gentle #sheet .fresco{background:var(--town) center / cover!important;filter:brightness(1.36) saturate(1.25)}
 :root.gentle #sheet .folio:not(.characters .folio){background:radial-gradient(ellipse at top,#463729,#23232a 74%)}
-:root.gentle #sheet .characters .folio{background-image:linear-gradient(#24211c33,#381e1370 68%,#0b0908da),var(--armoryHall);background-size:cover;background-position:center}
+:root.gentle #sheet .veil.characters{background-image:linear-gradient(#24211c33,#381e1370 68%,#0b0908da),var(--armoryHall);background-size:cover;background-position:center}
 :root.gentle #sheet .hall .role{background-color:#1310108a}
 :root.gentle #sheet .hall .role[aria-pressed=true]{background-color:#755026bd}
 :root.gentle #sheet .dead{background:#34555c77}
@@ -2298,7 +2300,7 @@ dialog.film:has(.film-bridge) .film-field>:not(.leave){visibility:hidden}
 .touch #sheet .touch-guide{display:block}
 .touch #sheet .play-options small{font-size:15px}
 .touch #sheet .hall footer .action .icon{flex-shrink:0}
-.touch #sheet .veil.characters .folio{height:100%;width:100%;background-color:transparent;background-repeat:no-repeat}
+.touch #sheet .veil.characters .folio{height:100%;width:100%}
 .touch #sheet .characters .content{display:block;margin:0}
 .touch #sheet .characters .dismiss{right:3px;top:3px}
 .touch #sheet .hall{width:min(97%,76em);min-height:100%;max-height:none;height:auto;grid-template-rows:auto minmax(30em,1fr) auto;grid-template-columns:27% minmax(0,1fr) 27%}
