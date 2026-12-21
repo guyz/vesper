@@ -840,8 +840,11 @@ dialog.film:not(.controls) .film-field{pointer-events:none}
 #sheet .ending .action{max-width:22em;margin:.7em auto 0}
 
 /* Equipment and services */
-#sheet .stock{grid-template-columns:26% 40% 34%;min-height:25em}
+#sheet .content:has(>.stock){display:flex;flex-direction:column}
+#sheet .shop-title{flex:none}
+#sheet .stock{grid-template-columns:26% 40% 34%;min-height:0}
 #sheet .stock>section{padding:1.22em}
+#sheet .stock :is(.attributes,.supplies,.knapsack){min-height:0;overflow:auto;scrollbar-width:thin}
 #sheet .attributes,#sheet .inspection{text-align:center}
 #sheet .inspect-model{position:relative;display:block;margin:0 auto}
 #sheet .inspect-model .icon{
@@ -901,7 +904,12 @@ dialog.film:not(.controls) .film-field{pointer-events:none}
 }
 #sheet button.cell:hover{filter:brightness(1.24)}
 #sheet .empty-note{font-style:italic;text-align:center;color:var(--dim);margin-top:.66em}
-#sheet .inspection{align-content:safe center}
+/* Give the buttons their own row. Long comparisons scroll above them. */
+#sheet .inspection{display:flex;flex-direction:column;min-height:0}
+#sheet .item-data{display:flex;flex-direction:column;min-height:0;margin:auto 0}
+#sheet .item-details{padding:.2em .08em;overscroll-behavior-y:auto}
+#sheet .item-data:has(.lost) .artwork{width:4.2em;margin:.2em auto .64em}
+#sheet .item-data:has(.lost) :is(.lore,.lost){margin-top:.55em}
 #sheet .artwork,#sheet .emblem{width:6.4em;margin:.36em auto 1.15em;box-shadow:var(--edge),0 0 1.6em #d98b382e}
 #sheet .item-data h3{color:var(--rarity);font-size:1.25em;letter-spacing:.01em}
 #sheet .item-data .heading{font-size:.63em;letter-spacing:.12em;margin:.58em auto;color:#c7ae8a}
@@ -910,7 +918,7 @@ dialog.film:not(.controls) .film-field{pointer-events:none}
 #sheet .lore,#sheet .lost{margin:.92em auto 0;line-height:1.23;font-style:italic}
 #sheet .lore{color:#ffd499}
 #sheet .lost{font-size:.91em}
-#sheet .commands{margin:1.3em auto .2em;display:grid;gap:.6em}
+#sheet .commands{flex:none;margin:.6em 0 .2em;display:grid;gap:.6em}
 #sheet .forge .stock .artwork{width:4.1em;margin:.18em auto .55em}
 #sheet .forge .stock .commands{margin-top:.68em}
 #sheet .forge .stock :is(.lore,.lost){margin-top:.65em}
@@ -1133,7 +1141,7 @@ dialog.film:not(.controls) .film-field{pointer-events:none}
   #sheet .stock .cameo{width:3.5em;margin-bottom:.43em}
   #sheet .gear .cell>i{margin-bottom:.21em}
   #sheet :is(.forge,.apothecary) .stock .artwork{display:none}
-  #sheet :is(.forge,.apothecary) .stock .commands{position:sticky;bottom:-.6em;background:#120f0e;padding:.5em 0;margin-top:.26em}
+  #sheet :is(.forge,.apothecary) .stock .commands{margin-top:.26em}
   #sheet :is(.forge,.apothecary) .stock .lore{margin-top:.5em;font-size:.96em}
   #sheet :is(.forge,.apothecary) .stock .heading{margin:.32em 0}
   #sheet :is(.forge,.apothecary) .stock .commands .action{min-height:2.33em}
@@ -1228,14 +1236,12 @@ dialog.film:not(.controls) .film-field{pointer-events:none}
 #sheet .view-control{display:grid;width:1.94em;height:1.8em;place-items:center;border:1px solid var(--rule);color:#e8c487;background:var(--iron)}
 #sheet .view-control:hover{border-color:var(--gold);color:white}
 #sheet .view-control .icon{width:1.05em;height:1.05em}
-#sheet .armory .inspection{display:flex;flex-direction:column;gap:1.1em;padding:1.2em}
-#sheet .armory .item-data{margin:auto 0}
+#sheet .armory .inspection{gap:1.1em;padding:1.2em}
 #sheet .armory .artwork{width:5.32em;margin-bottom:.86em}
 #sheet .armory .view-title{padding-bottom:.68em;border-bottom:1px solid var(--rule)}
 #sheet .forge .armory{height:min(34.5em,calc(93vh - .5em))}
 #sheet .forge .armory .view-title{padding-right:2.05em}
 #sheet .forge .armory .artwork{width:4em}
-#sheet .armory .commands{position:sticky;bottom:-1.1em;padding:.52em 0;margin-top:.55em;background:#110f0f}
 #sheet .fitting .action{font-size:.76em;min-height:2.35em}
 #sheet .fitting .primary:disabled{filter:none;opacity:1}
 #sheet .armory .item-data dl{text-align:left}
@@ -1243,7 +1249,6 @@ dialog.film:not(.controls) .film-field{pointer-events:none}
   #sheet .armory{height:calc(93vh - 4em)}
   #sheet .armory .inspection{gap:.68em;padding:.86em}
   #sheet .armory .artwork{width:3.7em}
-  #sheet .armory .commands{margin-top:.68em;bottom:-.85em}
   #sheet .armory .item-data dl{margin:.3em 0}
   #sheet .view-armor{font-size:.7em;letter-spacing:0;white-space:nowrap}
   #sheet .swatches{width:3.96em}
@@ -1255,7 +1260,6 @@ dialog.film:not(.controls) .film-field{pointer-events:none}
   #sheet .armory .item-data dl div{min-height:1.37em}
   #sheet .armory .item-data .heading{margin:.21em auto}
   #sheet .armory .item-data p{margin-top:.4em}
-  #sheet .armory .commands{position:sticky;bottom:-.85em;background:#110f0f;padding:.4em 0}
   #sheet .armory .inspection .action{font-size:.76em;min-height:2.2em}
   #sheet .armory .swatches{width:3.56em}
 }
@@ -1284,7 +1288,6 @@ dialog.film:not(.controls) .film-field{pointer-events:none}
   #sheet .stock .knapsack>.row:first-child h3{font-size:.76em}
   #sheet .shop-title .cameo{width:2.32em}
   #sheet .shop-title span:not(.portrait){display:none}
-  #sheet .stock .commands{position:sticky;bottom:-.6em;padding:.42em 0;background:#120f0e}
   #sheet .stock .action{padding:.42em .37em}
   #sheet .view-armor{font-size:.72em}
   #sheet .stock .attributes dl div{font-size:.93em;min-height:1.42em}
@@ -1293,7 +1296,6 @@ dialog.film:not(.controls) .film-field{pointer-events:none}
   #sheet .stock .bag-grid{gap:.4em}
   #sheet .armory .view-tools small{margin:0 .3em}
   #sheet .armory .view-title .heading{font-size:.64em}
-  #sheet .armory .commands{bottom:-.78em}
   #sheet .options input[type=range]{width:42%}
   #sheet .choice h2{font-size:1.12em}
   #sheet .nodes .node>span{font-size:.81em}
@@ -2183,7 +2185,7 @@ dialog.film:not(.controls) .film-field{pointer-events:none}
 .touch #sheet .item-data{min-width:0}
 .touch #sheet .item-data h3,.touch #sheet .choice h2{font-size:1.18em;text-wrap:balance}
 .touch #sheet .inspection .heading{font-size:.76em}
-.touch #sheet .item-data .commands{position:static;background:none;gap:9px;margin:10px 0 0;padding:.2em 0}
+.touch #sheet .item-data .commands{gap:9px;margin:10px 0 0;padding:.2em 0}
 .touch #sheet .commands .row{flex-wrap:wrap}
 .touch #sheet .commands .action{flex:1 0 auto;width:auto;padding:.46em .32em}
 .touch #sheet .gear .cell{font-size:13px;letter-spacing:0}
@@ -2221,6 +2223,7 @@ dialog.film:not(.controls) .film-field{pointer-events:none}
   .touch #sheet .hall header h2{font-size:1.6em}
   .touch #sheet .hall .trim{height:11px;max-width:90%}
   .touch #sheet .hall .selection{padding-left:2%}
+  .touch #sheet .content:has(>.stock){display:block}
   .touch #sheet .stock{grid-template-columns:1fr 1fr}
   .touch #sheet .stock .attributes,.touch #sheet .stock .supplies{grid-row:2;grid-column:1/-1;border-top:1px solid var(--rule);max-height:none}
   .touch #sheet .attributes{display:grid;grid-template-columns:36% minmax(0,1fr);align-items:center;gap:.25em 1.45em}
@@ -2231,7 +2234,9 @@ dialog.film:not(.controls) .film-field{pointer-events:none}
   .touch #sheet .stock .bag-grid{max-height:none;overflow:visible}
   .touch #sheet .stock .cell.empty:nth-last-child(-n+10){display:none}
   .touch #sheet .stock .bag-grid:not(:has(button)) .cell.empty{display:none}
-  .touch #sheet .stock .item-data{position:sticky;top:1em}
+  /* The pack and attributes share one scroll on narrow screens. Keep the
+     selected item within the safe height below the character tabs. */
+  .touch #sheet .stock .item-data{position:sticky;top:1em;margin:0;max-height:calc(var(--vh) - 49px - 3em)}
   .touch #sheet .choice .emblem,.touch #sheet .choice .trim{display:none}
   .touch #sheet .choice .heading{margin:.38em auto}
   .touch #sheet .study{display:block}
@@ -2291,7 +2296,7 @@ dialog.film:not(.controls) .film-field{pointer-events:none}
   .touch #sheet .stock .gear{margin:.66em 0}
   .touch #sheet .stock .row h3{font-size:.91em}
   .touch #sheet .armory,.touch #sheet .forge .armory{display:flex;height:auto;flex-direction:column}
-  .touch #sheet .armory .inspection{overflow:visible;gap:.44em}
+  .touch #sheet .armory .inspection{max-height:calc(var(--vh) - 61px);gap:.44em}
   .touch #sheet .armory .model{height:clamp(260px,48dvh,440px)}
   .touch #sheet .view-tools small{display:none}
   .touch #sheet .view-tools{gap:4px}
@@ -2322,9 +2327,15 @@ dialog.film:not(.controls) .film-field{pointer-events:none}
   .touch #sheet .scene .responses button{font-size:16px}
   .touch #sheet .centered{padding:1em 2em}
   .touch #sheet .pause h2{font-size:1.57em}
-  .touch #sheet .stock .item-data{position:static}
-  .touch #sheet .stock .artwork{display:block;width:3.8em}
+  .touch #sheet .stock .artwork{display:none}
   .touch #sheet .armory,.touch #sheet .forge .armory{height:calc(var(--vh) - 61px);min-height:220px}
+}
+@media(max-width:675px) and (orientation:landscape){
+  .touch #sheet .armory,.touch #sheet .forge .armory{display:grid;grid-template-columns:55% 45%}
+  .touch #sheet .armory .model{height:auto}
+  .touch #sheet .armory .inspection{padding:.58em}
+  .touch #sheet .armory .item-data .commands{gap:.35em;margin-top:.4em}
+  .touch #sheet .armory .commands .action{min-height:38px}
 }
 @media(max-width:365px){
   .touch #sheet .hall .role .seal{width:1.63em;height:1.63em}
@@ -10068,7 +10079,7 @@ void main(){
         ${t.bag.length?"":'<p class="empty-note">Your pack is empty.</p>'}
         <small class="rating-note">Arrows compare Item Power with your equipped gear in the same slot. The score includes tempering and excludes legendary effects.</small>
       </section>
-      <section class="inspection" data-scroll="details-${o?.id}">${o?this.inspect(o,r):"No equipment"}</section>
+      <section class="inspection">${o?this.inspect(o,r):"No equipment"}</section>
     </div>`}viewTools(){let e=(t,r,i)=>`<button class="view-control" data-action="p:view:${t}" aria-label="${r}" title="${r}">${i}</button>`;return`<div class="view-tools">
           ${e("ArrowLeft","Rotate left \xB7 \u2190",Ue("arrow"))}
           ${e("ArrowRight","Rotate right \xB7 \u2192",Ue("arrow"))}
@@ -10087,25 +10098,27 @@ void main(){
         </div>
         ${this.viewTools()}
       </section>
-      <section class="inspection" data-scroll="details-${e.id}">
+      <section class="inspection">
         <div class="row view-title">${Gn("Rowan \xB7 Level "+i.level)} ${ga(i.gold)}</div>
         ${s?`<div class="row fitting">${Pt("compare:worn","Equipped",this.showWorn?"primary":"",this.showWorn)+Pt("compare:next","Preview",this.showWorn?"":"primary",!this.showWorn)}</div>`:""}
         ${this.inspect(e,r)}
       </section>
     </div>`}inspect(e,t){let r=this.g.s,i=r.gear[e.slot],s=e.id===i?.id,o=s?void 0:i,a=t&&e.up<3?{...e,up:e.up+1}:null,l=Jl(e,r.gear),c=l.delta,h=c===void 0?"":c===0?"<span>Equal</span>":`<span class="${l.state}">${c>0?"+":"\u2212"}${Math.abs(c)}</span>`,f=y=>Object.values(r.gear).find(x=>x?.slot!==e.slot&&x?.unique===y),u=e.unique&&f(e.unique),d=o?.unique&&o.unique!==e.unique&&!f(o.unique)?o.unique:void 0,m=Object.keys(Xh).map(y=>{let x=Yl(e,y),w=o?x-Yl(o,y):0;if(!x&&!w)return"";let P=a&&x?`<em>+${Yl(a,y)-x}${K1(y)}</em>`:"",k=w?`<em class="${w<0?"loss":"gain"}">${w>0?"+":""}${w}${K1(y)}</em>`:"";return`<div><dt>${Xh[y]}</dt><dd>${x}${K1(y)}${P}${k}</dd></div>`}).join(""),v=Au(e),b=this.confirm==="sell"?`<p>Sell ${Tc(e.name)}? You can\u2019t buy it back.</p><div class="row">${Pt("cancel","Keep")+Pt("sell","Sell "+ga(v),"danger")}</div>`:`${t?Pt("upgrade",e.up>=3?"Fully tempered":Ue("anvil")+" Temper "+ga(Sh(e)),"primary",e.up>=3||r.gold<Sh(e)):""}
        ${s?`<p class="equipped">${Ue("check")} Equipped</p>`:`<div class="row">${Pt("equip","Equip",t?"":"primary")+Pt(e.tier>=2?"confirm:sell":"sell","Sell "+ga(v))}</div>`}`;return`<div class="item-data" style="--rarity:${cs[e.tier]}">
-      <div class="artwork">${this.iconFor(e)}</div>
-      <h3>${Tc(e.name)}${e.up?" +"+e.up:""}</h3>
-      ${Gn(uv[e.tier]+" "+(e.slot==="weapon"?ar[this.g.s.classId].arm:fv[e.slot])+" \xB7 Lv. "+e.level)}
-      <div class="item-power">Item Power <strong>${l.power}</strong>${h}</div>
-      ${o?`<small>Equipped \xB7 ${Tc(o.name)}${o.up?" +"+o.up:""} \xB7 ${l.equipped}</small>`:s?"":"<small>This slot is empty.</small>"}
-      ${a?`<small class="tempering">Tempering raises Item Power to ${J1(a)}.</small>`:""}
-      <dl>${m}</dl>
-      ${a?'<small class="tempering">Gold numbers show what tempering adds.</small>':""}
-      ${R9(r,e).map(y=>`<small class="limit-note">${y}</small>`).join("")}
-      ${e.unique?`<p class="lore">${dv(r,e.unique)}</p>`:""}
-      ${u?`<small class="limit-note">${Tc(u.name)} already gives you this effect. It only applies once.</small>`:""}
-      ${d?`<p class="lost">Bonus you\u2019ll lose \xB7 ${dv(r,d)}</p>`:""}
+      <div class="item-details" data-scroll="details-${e.id}">
+        <div class="artwork">${this.iconFor(e)}</div>
+        <h3>${Tc(e.name)}${e.up?" +"+e.up:""}</h3>
+        ${Gn(uv[e.tier]+" "+(e.slot==="weapon"?ar[this.g.s.classId].arm:fv[e.slot])+" \xB7 Lv. "+e.level)}
+        <div class="item-power">Item Power <strong>${l.power}</strong>${h}</div>
+        ${o?`<small>Equipped \xB7 ${Tc(o.name)}${o.up?" +"+o.up:""} \xB7 ${l.equipped}</small>`:s?"":"<small>This slot is empty.</small>"}
+        ${a?`<small class="tempering">Tempering raises Item Power to ${J1(a)}.</small>`:""}
+        <dl>${m}</dl>
+        ${a?'<small class="tempering">Gold numbers show what tempering adds.</small>':""}
+        ${R9(r,e).map(y=>`<small class="limit-note">${y}</small>`).join("")}
+        ${e.unique?`<p class="lore">${dv(r,e.unique)}</p>`:""}
+        ${u?`<small class="limit-note">${Tc(u.name)} already gives you this effect. It only applies once.</small>`:""}
+        ${d?`<p class="lost">Bonus you\u2019ll lose \xB7 ${dv(r,d)}</p>`:""}
+      </div>
       <div class="commands">${b}</div>
     </div>`}apothecary(){let e=this.g.s;return`<section class="supplies"><h3>Supplies</h3>${[["flask","Flask belt",115,e.flaskSlots>=6?`Your belt holds all ${e.flaskSlots} charges.`:`Carry one more flask charge. You have ${e.flaskSlots} of 6 slots.`,e.flaskSlots>=6],["amulet","Sealed amulet",86,`A level ${e.level} amulet, either Relic (78%) or Legendary (22%).`,!1],["reset","Water of forgetting",25,"Reset your talents and skill ranks to get all spent points back.",!Ah(e)]].map(([r,i,s,o,a])=>{let l=r==="reset"&&this.confirm===r;return`<div><strong>${i}</strong><p>${l?"Spend 25 gold to reset your talents and skill ranks?":o}</p>
       <div class="row">${l?Pt("cancel","Cancel"):""}${Pt(r==="reset"&&!l?"confirm:reset":"buy:"+r,a?r==="reset"?"No points spent":"Full":(l?"Reset ":"Buy ")+ga(s),"",a||e.gold<s)}</div></div>`}).join("")}</section>`}talents(){let e=this.g.s,t=this.g.stats,r=ja({...e,level:e.level+1});return`<div class="training-tabs">
